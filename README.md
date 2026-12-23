@@ -1,2 +1,2 @@
 # bachbibo
-My personal website
+Learning Gihut no fun
